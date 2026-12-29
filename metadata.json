@@ -1,0 +1,6 @@
+{
+  "name": "HSC প্রশ্নপত্র",
+  "description": "এইচএসসি সকল বিষয়ের সৃজনশীল (CQ) ও বহুনির্বাচনি (MCQ) প্রশ্নপত্র তৈরি, বাংলা বানান সংশোধন, PDF থেকে প্রশ্ন সংগ্রহ, A4 প্রিন্ট ও ব্যাকআপ অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

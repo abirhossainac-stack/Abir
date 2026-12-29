@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/charter_navy</item>
+        <item name="android:statusBarColor">@color/charter_navy</item>
+        <item name="android:navigationBarColor">@color/charter_parchment</item>
+    </style>
+</resources>
